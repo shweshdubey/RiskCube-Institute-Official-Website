@@ -1,121 +1,217 @@
 # RiskCube Institute — Official Website
 
-A fully responsive, multi-section corporate website built for **RiskCube Institute (RCI)** — an industry-led training and deployment institute focused on digital, cyber, and AI risk. Built with pure **HTML, CSS, and JavaScript** — no frameworks, no dependencies.
+A fully responsive corporate website built for **RiskCube Institute (RCI)** — an industry-led training and deployment institute focused on **digital, cyber, and AI risk**.
+
+The website is built entirely with **HTML, CSS, and Vanilla JavaScript**, with no frameworks or external JavaScript dependencies.
+
+## 🔗 Live Demo
+
+**[View Live Website](https://shweshd.github.io/RiskCube-Institute-Official-Website/)**
 
 ---
 
-## Live Demo
+## 📸 Screenshots
 
->https://shweshd.github.io/RiskCube-Institute-Official-Website/
+### Desktop
 
----
+<img width="1905" height="911" alt="RiskCube Institute homepage" src="https://github.com/user-attachments/assets/a3376576-f59d-4bf8-9f37-ed72b40848f7" />
 
-## Screenshots
-<img width="1905" height="911" alt="image" src="https://github.com/user-attachments/assets/a3376576-f59d-4bf8-9f37-ed72b40848f7" />
-<img width="1900" height="917" alt="image" src="https://github.com/user-attachments/assets/20fd6ca5-c609-4412-a459-f7109c2cb118" />
-<img width="432" height="653" alt="image" src="https://github.com/user-attachments/assets/5af69619-8eea-4e92-8301-e1129c14b43d" />
+<img width="1900" height="917" alt="RiskCube Institute website section" src="https://github.com/user-attachments/assets/20fd6ca5-c609-4412-a459-f7109c2cb118" />
 
----
+### Mobile
 
-## Features
-
-### UI & Layout
-- Fully responsive design — mobile-first, tested across all screen sizes
-- Smooth scroll reveal animations using `IntersectionObserver`
-- Sticky navbar with dynamic background on scroll
-- Hamburger menu for mobile navigation (opens/closes on click and outside tap)
-
-### Sections
-- **Hero** — animated 3D CSS Rubik's cube, stats counter, CTA buttons
-- **About** — interactive card stack (click to cycle through Mission / Research / Impact cards)
-- **Services** — three service cards with icon, description, and tags
-- **Pipeline** — 4-step talent lifecycle (Train → Hire → Innovate → Deploy)
-- **Community** — active sector grid and community type cards
-- **Contact** — interest registration form with validation + secure login card
-
-### CUBON Chatbot
-- Custom-built AI-style chatbot with a **3D animated Rubik's Cube** character
-- 5 facial expressions (happy, thinking, surprised, cool, excited) triggered contextually
-- Keyword-based knowledge base covering Academy, Advisory, Pipeline, Community, and Contact topics
-- Typing indicator with randomised delay for realistic feel
-- Quick-reply buttons for common questions
-- Auto-wiggle animation and notification badge on page load
-
-### Contact & Login
-- Interest registration form with name, email, and message validation
-- Animated portal login card with password show/hide toggle
-- Button state feedback on successful form submission
+<img width="432" height="653" alt="RiskCube Institute mobile view" src="https://github.com/user-attachments/assets/5af69619-8eea-4e92-8301-e1129c14b43d" />
 
 ---
 
-## Tech Stack
+## ✨ Features
 
-| Technology | Usage |
-|---|---|
-| HTML5 | Semantic page structure |
-| CSS3 | Animations, Flexbox, Grid, custom properties |
-| Vanilla JavaScript | DOM manipulation, IntersectionObserver, event handling |
-| Google Fonts | Syne + DM Sans typefaces |
+### 🎨 UI & Layout
+
+* Fully responsive, mobile-first design
+* Responsive layouts across desktop, tablet, and mobile screens
+* Smooth scroll-reveal animations using `IntersectionObserver`
+* Sticky navigation bar with dynamic background behavior
+* Responsive hamburger menu for mobile navigation
+* Outside-click detection for closing the mobile menu
+* Custom CSS animations and transitions
+* Semantic HTML structure
+
+### 🧩 Website Sections
+
+* **Hero** — Animated 3D Rubik's Cube, statistics counter, and CTA buttons
+* **About** — Interactive card stack featuring Mission, Research, and Impact
+* **Services** — Service cards with descriptions, icons, and category tags
+* **Pipeline** — Four-stage talent lifecycle:
+  `Train → Hire → Innovate → Deploy`
+* **Community** — Sector grid and community-type cards
+* **Contact** — Interest registration form with validation and portal login interface
 
 ---
 
-## Project Structure
+## 🤖 CUBON Chatbot
 
+The website includes **CUBON**, a custom-built interactive chatbot interface featuring a 3D animated Rubik's Cube character.
+
+### Chatbot Features
+
+* 3D animated Rubik's Cube character
+* Five contextual facial expressions:
+
+  * Happy
+  * Thinking
+  * Surprised
+  * Cool
+  * Excited
+* Keyword-based knowledge base
+* Context-specific responses covering:
+
+  * Academy
+  * Advisory
+  * Pipeline
+  * Community
+  * Contact
+* Typing indicator with randomized response delay
+* Quick-reply buttons
+* Automatic character wiggle animation
+* Notification badge on page load
+
+> **Note:** CUBON is implemented entirely with client-side JavaScript using a predefined keyword-based knowledge base. It does not use an external AI API or backend service.
+
+---
+
+## 📋 Contact & Login
+
+The contact section includes:
+
+* Interest registration form
+* Name, email, and message validation
+* Form submission state feedback
+* Animated portal login card
+* Password visibility toggle
+* Interactive button states
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology                   | Usage                                                            |
+| ---------------------------- | ---------------------------------------------------------------- |
+| **HTML5**                    | Semantic page structure                                          |
+| **CSS3**                     | Responsive layouts, animations, Flexbox, Grid, custom properties |
+| **Vanilla JavaScript**       | DOM manipulation, event handling, chatbot logic, form validation |
+| **IntersectionObserver API** | Scroll-triggered reveal animations                               |
+| **Google Fonts**             | Syne and DM Sans                                                 |
+| **GitHub Pages**             | Website deployment                                               |
+
+---
+
+## 📁 Project Structure
+
+```text
+RiskCube-Institute-Official-Website/
+│
+├── index.html          # Main HTML structure
+├── style.css           # Styling, responsive layouts, and animations
+├── script.js           # Navigation, chatbot, forms, and interactions
+│
+└── ELEMENTS/
+    └──                # Custom cursor and icon assets
 ```
-├── index.html       # Main HTML file
-├── style.css        # All styles and animations
-├── script.js        # JavaScript — nav, chatbot, scroll reveal, form logic
-└── ELEMENTS/        # Customized cursor and icon assets
-```
 
 ---
 
-## Getting Started
+## 🚀 Getting Started
 
-No build step required. Just clone and open:
+This project does not require a build process, package manager, or framework.
+
+### 1. Clone the repository
 
 ```bash
-git clone https://shweshd.github.io/RiskCube-Institute-Official-Website/
-# Open index.html in your browser
+git clone https://github.com/shweshd/RiskCube-Institute-Official-Website.git
 ```
 
-Or deploy instantly:
-- **Netlify** — drag and drop the folder at [netlify.com/drop](https://netlify.com/drop)
-- **GitHub Pages** — push to a repo and enable Pages in Settings
+### 2. Open the project
+
+Navigate into the project directory:
+
+```bash
+cd RiskCube-Institute-Official-Website
+```
+
+Then open `index.html` in your browser.
+
+### Alternative
+
+You can also download the repository as a ZIP file and open `index.html` directly.
 
 ---
 
-## What I Learned
+## 🌐 Deployment
 
-- Building a custom chatbot from scratch using vanilla JS with a keyword knowledge base
-- Creating complex 3D CSS animations (rotating cube with faces and facial expressions)
-- Implementing `IntersectionObserver` for performant scroll-triggered animations
-- Designing and coding a fully responsive multi-section layout without any CSS framework
-- Form validation and UI state management with pure JavaScript
+The website can be deployed using any static hosting platform.
+
+### GitHub Pages
+
+1. Push the project to a GitHub repository.
+2. Open **Settings → Pages**.
+3. Select the deployment branch.
+4. Save the configuration.
+5. GitHub will generate the live website URL.
+
+### Netlify
+
+The project can also be deployed through Netlify by uploading the project folder or connecting the GitHub repository.
 
 ---
 
-## Author
+## 🧠 What I Learned
 
-**Shwesh Dubey**
-BCA Student — Parul University, Mumbai
+This project helped me strengthen my frontend development fundamentals and understand how interactive websites can be built without relying on frameworks.
+
+### Key Learning Areas
+
+* Building a complete responsive website using **HTML, CSS, and JavaScript**
+* Creating complex **3D CSS animations**
+* Designing an animated Rubik's Cube character with multiple states
+* Building a client-side chatbot using a **keyword-based knowledge base**
+* Using `IntersectionObserver` for performant scroll animations
+* Implementing responsive navigation and mobile interactions
+* Handling form validation and UI state changes with JavaScript
+* Structuring a multi-section corporate website
+* Deploying static websites using **GitHub Pages**
+* Designing interactive UI components without a CSS framework
+
+---
+
+## 👨‍💻 Author
+
+### Shwesh Dubey
+
+**BCA Student — Parul University**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-shweshd.github.io-blue?style=flat-square)](https://shweshd.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-shweshdubey-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/shweshdubey/)
-[![GitHub](https://img.shields.io/badge/GitHub-shweshd-181717?style=flat-square&logo=github)](https://github.com/shweshd/)
-[![Email](https://img.shields.io/badge/Email-shweshd@gmail.com-D14836?style=flat-square&logo=gmail)](mailto:shweshd@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-shweshdubey-0077B5?style=flat-square\&logo=linkedin)](https://www.linkedin.com/in/shweshdubey/)
+[![GitHub](https://img.shields.io/badge/GitHub-shweshd-181717?style=flat-square\&logo=github)](https://github.com/shweshd/)
+[![Email](https://img.shields.io/badge/Email-shweshd@gmail.com-D14836?style=flat-square\&logo=gmail)](mailto:shweshd@gmail.com)
 
 ---
 
-## Other Projects
+## 📌 Other Projects
 
-| Project | Tech | Live |
-|---|---|---|
-| Personal Portfolio | HTML5, CSS3, JavaScript, GitHub Pages | [shweshd.github.io/Portfolio](https://shweshd.github.io/Portfolio/) |
-| YouTube Frontend Clone | HTML5, CSS3, UI/UX Design | [shweshd.github.io/YouTube-Clone](https://shweshd.github.io/YouTube-Clone) |
+| Project                    | Technologies                          | Live Demo                                                |
+| -------------------------- | ------------------------------------- | -------------------------------------------------------- |
+| **Personal Portfolio**     | HTML5, CSS3, JavaScript, GitHub Pages | [View Project](https://shweshd.github.io/Portfolio/)     |
+| **YouTube Frontend Clone** | HTML5, CSS3, UI/UX Design             | [View Project](https://shweshd.github.io/YouTube-Clone/) |
 
 ---
 
-## License
+## 📄 License
 
-This project is for portfolio and educational purposes.
+This project is created for **portfolio and educational purposes**.
+
+---
+
+### ⭐ If you found this project interesting
+
+Feel free to explore the source code, check out the live demo, and view my other projects on GitHub.
